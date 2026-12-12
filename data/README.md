@@ -1,0 +1,1 @@
+Runtime CSV files are created here by the demo-data generator and MQTT listener. Live readings are ignored by Git to avoid committing personal network/device data.

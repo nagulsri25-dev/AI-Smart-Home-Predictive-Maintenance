@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#f8fafc"/>
+<text x="600" y="48" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="#172554">Low-Voltage Smart Home Predictive Maintenance Demo</text>
+<rect x="430" y="250" width="340" height="190" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="600" y="290" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#1e3a8a">ESP32 DevKit</text>
+<text x="600" y="330" text-anchor="middle" font-family="Arial" font-size="18" fill="#1e3a8a">I2C: SDA GPIO21 / SCL GPIO22</text>
+<text x="600" y="365" text-anchor="middle" font-family="Arial" font-size="18" fill="#1e3a8a">DS18B20: GPIO4</text>
+<text x="600" y="400" text-anchor="middle" font-family="Arial" font-size="16" fill="#1e3a8a">Wi-Fi → MQTT → Python AI</text>
+<rect x="65" y="145" width="245" height="115" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="187" y="185" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#14532d">MPU6050</text>
+<text x="187" y="220" text-anchor="middle" font-family="Arial" font-size="17" fill="#14532d">Vibration / acceleration</text>
+<rect x="65" y="335" width="245" height="115" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="187" y="375" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#14532d">INA219</text>
+<text x="187" y="410" text-anchor="middle" font-family="Arial" font-size="17" fill="#14532d">DC bus voltage/current</text>
+<rect x="65" y="525" width="245" height="115" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="187" y="565" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#14532d">DS18B20</text>
+<text x="187" y="600" text-anchor="middle" font-family="Arial" font-size="17" fill="#14532d">Temperature</text>
+<path d="M310 202 H430 M310 392 H430 M310 582 H370 V420 H430" stroke="#16a34a" stroke-width="4" fill="none"/>
+<text x="365" y="185" font-family="Arial" font-size="15" fill="#166534">I2C</text>
+<text x="365" y="375" font-family="Arial" font-size="15" fill="#166534">I2C</text>
+<text x="375" y="565" font-family="Arial" font-size="15" fill="#166534">1-Wire</text>
+<rect x="880" y="145" width="250" height="120" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="1005" y="185" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#78350f">Wi-Fi / MQTT</text>
+<text x="1005" y="220" text-anchor="middle" font-family="Arial" font-size="17" fill="#78350f">Local broker</text>
+<rect x="880" y="335" width="250" height="120" rx="12" fill="#f3e8ff" stroke="#9333ea" stroke-width="2"/>
+<text x="1005" y="375" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#581c87">Python AI</text>
+<text x="1005" y="410" text-anchor="middle" font-family="Arial" font-size="17" fill="#581c87">Isolation Forest</text>
+<rect x="880" y="525" width="250" height="115" rx="12" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+<text x="1005" y="565" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#881337">Dashboard</text>
+<text x="1005" y="600" text-anchor="middle" font-family="Arial" font-size="17" fill="#881337">Streamlit alerts</text>
+<path d="M770 300 H820 V205 H880 M1005 265 V335 M1005 455 V525" stroke="#64748b" stroke-width="4" fill="none"/>
+<rect x="430" y="500" width="340" height="125" rx="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="600" y="540" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="#334155">Isolated low-voltage DC supply</text>
+<text x="600" y="575" text-anchor="middle" font-family="Arial" font-size="17" fill="#334155">DC fan/motor demo load via INA219</text>
+<text x="600" y="605" text-anchor="middle" font-family="Arial" font-size="14" fill="#991b1b">Never connect this prototype to household AC mains</text>
+<text x="600" y="685" text-anchor="middle" font-family="Arial" font-size="15" fill="#475569">Conceptual block/wiring diagram — verify module pinouts and power requirements before assembly.</text>
+</svg>
